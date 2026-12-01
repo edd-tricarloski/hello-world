@@ -10,3 +10,8 @@ Hecho por Carlos, en 1º DAW del IES La Asunción
 - [home-assistant/core](https://github.com/home-assistant/core): Lo he elegido porque permite automatizar dispositivos del hogar utilizando Python.
 - [microsoft/vscode](https://github.com/microsoft/vscode): Lo he elegido porque es el editor de código que utilizamos en clase.
 - [react/react](https://github.com/react/react): Lo he elegido porque sirve para desarrollar interfaces web con JavaScript. Búsqueda: `language:javascript stars:>10000`.
+
+
+## Normas
+
+Todos los cambios llegan a `main` con un pull request.
